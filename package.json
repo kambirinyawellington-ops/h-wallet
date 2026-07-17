@@ -1,0 +1,21 @@
+{
+  "name": "h-wallet",
+  "version": "1.0.0",
+  "description": "Savings-focused e-wallet for Malawi with PayChangu integration",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --fix"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.0",
+    "vite": "^4.4.0",
+    "postcss": "^8.4.27",
+    "postcss-preset-env": "^9.1.0"
+  }
+}
